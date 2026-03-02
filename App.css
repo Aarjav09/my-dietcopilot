@@ -1,0 +1,110 @@
+/* ---------- GLOBAL ---------- */
+* {
+  box-sizing: border-box;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(180deg, #0f172a, #020617);
+  color: #e5e7eb;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+/* ---------- HEADER ---------- */
+.app-title {
+  text-align: center;
+  font-size: 3rem;
+  font-weight: 800;
+  color: #22c55e;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 1.1rem;
+  color: #9ca3af;
+  margin-bottom: 40px;
+}
+
+/* ---------- BUTTONS ---------- */
+button {
+  background: #22c55e;
+  color: #022c22;
+  border: none;
+  padding: 12px 20px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #16a34a;
+}
+
+/* ---------- INPUTS ---------- */
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  border: 1px solid #334155;
+  background: #020617;
+  color: #e5e7eb;
+}
+
+/* ---------- CARDS ---------- */
+.card {
+  background: #ffffff;
+  color: #020617;
+  border-radius: 18px;
+  padding: 24px;
+  margin-bottom: 30px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.card h2,
+.card h3 {
+  margin-top: 0;
+}
+
+/* ---------- DIET ---------- */
+.diet-day {
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 15px;
+  margin-bottom: 20px;
+}
+
+.diet-day:last-child {
+  border-bottom: none;
+}
+
+.meal {
+  margin-top: 10px;
+}
+
+.meal strong {
+  color: #16a34a;
+}
+
+.note {
+  font-size: 0.85rem;
+  color: #64748b;
+  margin-top: 4px;
+}
+
+/* ---------- LOADING ---------- */
+.loading {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #22c55e;
+}
